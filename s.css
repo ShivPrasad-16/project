@@ -1,0 +1,45 @@
+
+
+.repair{
+    color: crimson;
+}
+.about{
+  background: #e0c2e7;
+}
+.hero{
+  background: #aabdbe;
+}
+.custom-curve {
+  clip-path: ellipse(50% 100% at 50% 100%);
+  float:left;
+  padding:inline-end;
+  /* This creates a curve at the bottom of the image */
+}
+.custom-curve1 {
+  clip-path: ellipse(50% 50% at 50% 50%);
+  /* This creates a curve at the bottom of the image */
+}
+.list{
+    float:inline-start;
+}
+.main-title {
+    font-size: 100px;
+    margin-bottom: 20px;
+}
+.arch-image {
+  width: 400px; 
+  height: 500px;
+  object-fit: cover; /* Ensures the image doesn't stretch */
+  border-radius: 150px 150px 0 0; /* Top-left, Top-right, Bottom-right, Bottom-left */
+}
+.circle-image {
+  margin-top: 1px;
+  width: 150px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 50%; /* This makes any square image a perfect circle */
+  border: 4px solid rgb(171, 101, 101); /* Optional: adds that clean white gap seen in the photo */
+}
+.about{
+    color: crimson;
+}
